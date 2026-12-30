@@ -1,0 +1,6 @@
+{
+  "name": "Haider Jamal Filling Station",
+  "description": "Employee attendance sheet with real-time reporting, PDF export, and connected Google Drive, Google Sheets, and Google Calendar integration for Haider Jamal Filling Station.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

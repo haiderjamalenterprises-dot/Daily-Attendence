@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="108" fill="#0F1E2E"/>
+  <rect x="36" y="36" width="440" height="440" rx="84" fill="none" stroke="#0D7A5F" stroke-width="10" stroke-opacity="0.45"/>
+  <!-- Fuel dispenser icon centered inside safe zone -->
+  <g transform="translate(132, 118)">
+    <rect x="16" y="16" width="160" height="244" rx="22" fill="#0D7A5F"/>
+    <rect x="38" y="42" width="116" height="72" rx="10" fill="#FFFFFF"/>
+    <rect x="52" y="58" width="54" height="14" rx="4" fill="#0F1E2E"/>
+    <rect x="52" y="82" width="88" height="12" rx="4" fill="#0D7A5F" fill-opacity="0.5"/>
+    <rect x="0" y="250" width="192" height="24" rx="10" fill="#FFFFFF"/>
+    <path d="M176 76 L206 104 C216 113 222 126 222 140 L222 204 C222 220 209 232 194 232 L180 232" fill="none" stroke="#6EE7B7" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="222" cy="126" r="14" fill="#6EE7B7"/>
+    <rect x="54" y="148" width="84" height="70" rx="10" fill="#0F1E2E" fill-opacity="0.35"/>
+    <path d="M96 164 L110 185 A16 16 0 1 1 82 185 Z" fill="#FFFFFF"/>
+  </g>
+</svg>
